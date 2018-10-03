@@ -1,5 +1,12 @@
 # A Decentralized Review Platform
 
+# Introduction
+WIP
+
+## Background
+WIP
+
+# Galleon
 ## Philosophy
 
 Public, permissionless blockchains are dependent for their security 
