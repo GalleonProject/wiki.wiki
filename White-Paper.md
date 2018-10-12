@@ -1,8 +1,12 @@
 # Galleon - A Decentralized Review Platform
 
-(WIP: Abstract goes here)  
+Nowadays we have huge amount information on the Internet such as blog, news, Q&A website, SNS and so on. But do you think that information is really accurate? We know many cases that information was fraud or mistake.
 
-To catch up our project quickly, please visit [Galleon Official Webpage](https://galleon.network/)
+Galleon, a decentralized review platform, aims to increase accuracy of the information on the Internet powered by blockchain technology and token incentive mechanism. The idea is very simple. You can get galleon token only when you post information and reviewers judge that as being accurate. There is no doubt that accuracy is value. So, galleon token works as monetary incentive.
+
+Galleon can make some of information on the Internet more accurate. This opens new era of information sharing on the Internet.
+
+You can enjoy our official website here: https://galleon.network/
 
 # Philosophy
 
