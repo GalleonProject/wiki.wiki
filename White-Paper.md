@@ -2,39 +2,67 @@
 
 Nowadays we have huge amount information on the Internet such as blog, news, Q&A website, SNS and so on. But do you think that information is really accurate? We know many cases that information was fraud or mistake.
 
-Galleon, a decentralized review platform, aims to increase accuracy of the information on the Internet powered by blockchain technology and token incentive mechanism. The idea is very simple. You can get galleon token only when you post information and reviewers judge that as being accurate. There is no doubt that accuracy is value. So, galleon token works as monetary incentive.
+Galleon, a decentralized review platform, aims to increase accuracy of the information on the Internet powered by blockchain technology and token incentive mechanism. The idea is very simple. You can get Galleon token when you post issue and reviewers judge that as being accurate. Then, we get fact, accuracy-secured information, as a result of the review. Doing review is not easy work and there is no doubt that accuracy is value. A financial value of the token comes from this added value. So, Galleon token works as monetary incentive.
 
 Galleon can make some of information on the Internet more accurate. This opens new era of information sharing on the Internet.
 
 You can enjoy our official website here: https://galleon.network/
 
-# Philosophy
+# Introduction
 
-Public, permissionless blockchains are dependent for their security 
-and reliability on their mechanism design. 
-We believe Cryptoeconomics technology can make the world fair place.
+## Background
 
-If every issue has transparency, people would be able to correct their wrongs.
+_TBA_
 
-Review could be one of the ways to support transparency of almost all issues. 
-So we decided to create a mechanism design with Cryptoeconomics to give 
-Review power for all real issues and make sustainable itself.
+## Goals
 
-# Innovative points of the Galleon
+Galleon provides a community based venue for proposing and discussing new decentralized review platform features. Each proposal will be discussed in its own repository within the GitHub account. Membership of the group is open to everybody.
 
-Nowadays everyone can become a content creator. A content here includes public articles and images on the Internet as well as any transaction records on this real world. On the other hand the CORRECTNESS of those contents is not secured as side effects of such environment of freely creating contents. Galleon can secure the correctness of any kinds of contents by putting review scores based on byzantine fault tolerant review mechanism which is explained in following section, and that is most innovative point of Galleon.
+## Scope of Work
 
-Doing review is becoming a burden to reviewer. Now any contents on the Internet is available without such a burden, so review mechanism does not work unless there are some incentives. Therefore Galleon publish a financially valued token and give that to reviewers as a incentive to do a review. Galleon has a feature of accumulating correctness-secured contents that the Internet does not have, and that correctness is exactly added value. A financial value of Galleon token comes from this added value. 
+The Community Group will accept and discuss any proposal for a decentralized review platform feature that would be used from a browser or similar user agent. The Community Group will also develop and maintain SmartContracts and SDK for 3rd party developers.
 
-In addition, Galleon introduces an idea of reputation to each player. Creators who continuously generate correct contents and Reviewers who repeatedly do correct review can get high incentives. The others cannot get such high incentives. By this design will be able to refresh by itself and only correct contents are remained on this platform because only good creators and reviewers will be there. This also means Galleon is sustainable platform.
+# Galleon
 
-# Mechanism Design
+## Philosophy
 
-## Objective
+Public, permissionless blockchains are dependent for their security and reliability on their mechanism design. We believe Cryptoeconomics technology can make the world fair place.
+
+On the Internet, we cannot confirm the reliability of almost all information. We think that there are many areas where needs accurate information on the Internet. The decentralized review process could be one of the ways to assure reliability. People have contributed for free so far on the Internet, but people should be able to receive rewards for intellectual contribution on the future.
+
+We believe a mechanism design approach can achieve this as sustainable platform while producing value of trust continuously.
+
+## Galleon Platform
+
+![Galleon Platform and Applications](https://galleon.network/assets/images/docs/platform_and_applications.png)
+
+Galleon Platform is built as SmartContracts on the public blockchain Ethereum and provides SDK for 3rd party developers. By using the SDK, Developer can easily connect their site with our SmartContracts.
+
+#### At a high-level, the operations provided by the Kernel Contracts are:
+
+* **A consensus algorithm for finalize review process.**
+
+* **A mechanism for evaluating player's contribution score.** The platform can secure the accuracy of any kinds of information by putting review scores based on byzantine fault tolerant review mechanism which is explained in following section, and that is most innovative point of Galleon.
+
+* **A mechanism for reputation score.** Creators who continuously generate correct contents and reviewers who repeatedly do correct review can get high incentives. The others cannot get such high incentives. By this design will be able to refresh by itself and only correct contents are remained on this platform because only good creators and reviewers will be there. This contributes reducing attacks and  sustainability.
+
+* **A mechanism for matching issue and reviewer.**
+
+* **A mechanism for minting token.**
+
+* **A method for assuring tamper proof and traceability of information.**
+
+* **A method for transferring rewards.**
+
+## Galleon Token
+
+_TBA_
+
+## Mechanism Design
+
+### Objective
 
 Each player intellectually contributes to maximizing their gain.
-
-## Platform
 
 ### Action Round Design
 
@@ -46,7 +74,7 @@ A user who creates convincing and valuable contents can keep to get rewards, and
 
 ### Player Role Design
 
-* Creater
+* Creator
     - Everyone can join
 * Reviewer
     - Everyone can join
@@ -68,7 +96,7 @@ A user who creates convincing and valuable contents can keep to get rewards, and
 
 * A staking will be confiscated in the case that community manually recognizes fraudulence of voters.  
 
-### Contents Lifecycle Design
+### Contents Life Cycles Design
 
 ```
 OPEN -> ROUND 1 -> ROUND 2 ... ROUND n
@@ -89,16 +117,16 @@ OPEN -> ROUND 1 -> ROUND 2 ... ROUND n
 ### Calculate Contribution Design(Draft)
 
 * Creator
-    - [+5] Get Review
-    - [+2] Get Good vote
-    - [-5] Get Bad vote
-    - [+5] Get the status CONFIRMED
+  - [+5] Get Review
+  - [+2] Get Good vote
+  - [-5] Get Bad vote
+  - [+5] Get the status CONFIRMED
 * Reviewer
-    - [+2] Post a review
-    - [+5] Get the status CONFIRMED
-    - [-5] Get Bad vote
+  - [+2] Post a review
+  - [+5] Get the status CONFIRMED
+  - [-5] Get Bad vote
 * Voter
-    - [+3] Get the status CONFIRMED
+  - [+3] Get the status CONFIRMED
 
 ### Reputation Design
 
@@ -114,7 +142,7 @@ Platform supports very primitive review, contents finality and calculate contrib
 
 * The reliability of information is important.
 * Auditing is important.
-    - This platform eliminate the intermediate cost of audit.
+  - This platform eliminate the intermediate cost of audit.
 
 We think following kind of applications should use our platform to get self-sustainability and quality:
 
@@ -125,9 +153,17 @@ We think following kind of applications should use our platform to get self-sust
 * Social insurance system
 * etc…
 
-We are also planning to make Q&A application as Proof of Concept.
+## Who choses Galleon Platform?
 
-# Challenges that need to be overcome to evolve existing technology to business level
+_TBA_
+
+## How to integrate with Galleon Platform?
+
+_TBA_
+
+# Miscellaneous And Concerns
+
+## Challenges that need to be overcome
 
 Actually the above mechanism design is just a idea, not confirmed yet that it works as we expected. It is a state-of-the-art field to apply mechanism design with game theory and behavioral economics to cryptoeconomics. That why we need abundant knowledge of both economics and blockchain technology. 
 For the decisions of parameters below, for example, we need more and more knowledge of both economics and blockchain for sustainable platform.
@@ -144,3 +180,11 @@ In addition we need some advice from experts if our mechanism design does not wo
 ## Known issues to be overcome in development
 
 As mentioned above, because we are going to create new economy, we need knowledge or talent about economics. We, proposing creators, study following three materials and are currently planning to ask experts for cooperating with us: 1) Pure economics which define environment, 2) Behavioral economics which explorer the realistic origin of decision making and motivation of humans, and 3) Game theory which consider mechanism design of incentive.
+
+# Conclusion
+
+_TBA_
+
+# Glossary
+
+_TBA_
